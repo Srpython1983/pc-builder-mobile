@@ -1,0 +1,32 @@
+{
+  "name": "pc-builder-mobile",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start":    "expo start",
+    "android":  "expo start --android",
+    "ios":      "expo start --ios",
+    "build:android": "eas build --platform android --profile preview",
+    "build:ios":     "eas build --platform ios --profile preview"
+  },
+  "dependencies": {
+    "expo":                        "~50.0.0",
+    "expo-router":                 "~3.4.0",
+    "expo-status-bar":             "~1.11.1",
+    "expo-secure-store":           "~12.8.1",
+    "react":                       "18.2.0",
+    "react-native":                "0.73.4",
+    "react-native-safe-area-context": "4.8.2",
+    "react-native-screens":        "~3.29.0",
+    "react-native-gesture-handler": "~2.14.0",
+    "@react-navigation/native":    "^6.1.9",
+    "axios":                       "^1.6.2",
+    "@expo/vector-icons":          "^14.0.0",
+    "react-native-reanimated":     "~3.6.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/react": "~18.2.45",
+    "typescript": "^5.1.3"
+  }
+}
