@@ -7,7 +7,7 @@
 
 export const API_URL = __DEV__
   ? 'http://10.0.2.2:3000'   // emulador Android
-  : 'https://tuapi.com'       // producción (cambiar cuando despliegues)
+  : 'https://pc-builder-api-production.up.railway.app'       // producción (cambiar cuando despliegues)
 
 // Colores del tema — reutilizados en todos los componentes
 export const COLORES = {
